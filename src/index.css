@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.active{
+  color: blueviolet;
+}
+div {
+  white-space: pre-wrap;
+}
